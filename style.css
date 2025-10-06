@@ -1,0 +1,87 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #fdf6e3; /* A soft, welcoming cream color */
+    color: #586e75; /* A gentle, muted text color */
+}
+
+header {
+    padding: 20px;
+    text-align: center;
+    /* Placeholder for a textile-inspired background pattern */
+    background-color: #eee8d5; 
+    border-bottom: 2px solid #e53935; /* Vibrant Red */
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 3px solid #268bd2; /* A friendly blue for the border */
+}
+
+#main-nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(238, 232, 213, 0.8); /* Semi-transparent background */
+    padding: 10px 0;
+    transition: opacity 0.5s ease;
+    opacity: 0; /* Hidden by default */
+}
+
+#main-nav:hover {
+    opacity: 1; /* Fades in on hover */
+}
+
+#main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#main-nav li {
+    margin: 0 15px;
+}
+
+#main-nav img {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.2s ease-in-out;
+}
+
+#main-nav img:hover {
+    transform: scale(1.1) rotate(5deg); /* Playful wobble effect */
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+section {
+    padding: 40px 20px;
+    margin-bottom: 20px;
+    /* Placeholder for section border motifs */
+    border: 5px double #cb4b16; /* Decorative border inspired by textiles */
+    background-color: #fffde7; /* Warm Yellow Tint */
+}
+
+h1, h2 {
+    background-color: #4caf50; /* Vibrant Green */
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0;
+    margin: -40px -20px 20px -20px; /* Make it a banner */
+}
+
+.inspirational-phrase {
+    font-style: italic;
+    text-align: center;
+    color: #4caf50; /* Vibrant Green */
+}
